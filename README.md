@@ -5,7 +5,7 @@
 
 Group Digest 通过浏览器页面读取各平台的群聊内容，提炼里面的精华内容做成markdown文档，可用于AI录入知识库或生成社群周报获取有价值的信息，还可以一个命令做成文档上传至飞书，目前支持的平台有抖音、Telegram、X / Twitter等通用网页聊天。
 
-Group Digest reads group chat content from platforms via browser pages, extracts core highlights and compiles them into Markdown documents. These documents can be imported into AI knowledge bases or used to generate community weekly reports, and can also be created and uploaded to Lark with a single command.
+Group Digest reads group‑chat content from various platforms via browser pages, extracts key highlights to generate Markdown documents. These documents can be imported into AI knowledge bases or used to create community weekly reports for valuable insights. It also supports generating documents with a single command and uploading them to Feishu. Currently supported platforms include web‑based chats on Douyin, Telegram, X / Twitter, and others.
 
 ## 功能亮点 / Highlights
 
